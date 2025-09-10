@@ -1,0 +1,211 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: rgb(231, 231, 231);
+}
+
+/* Header */
+.header {
+  padding: 16px;
+  background: #fff;
+  border-bottom: 1px solid #ccc;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+.header h1 { font-size: 2rem; }
+.header-actions button {
+  margin-left: 8px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.header-actions .primary {
+  background: #ffd700;
+  border: none;
+  color: #000;
+}
+
+/* Search bar */
+.search-bar {
+  display: flex;
+  gap: 8px;
+  margin: 16px;
+}
+.search-bar input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+/*
+.filters {
+  display: flex;
+  gap: 8px;
+  margin: 0 16px 16px;
+  flex-wrap: wrap;
+}
+
+.filters button {
+  padding: 6px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+*/
+
+/* Table */
+.ventas-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+.ventas-table th,
+.ventas-table td {
+  border-bottom: 1px solid var(--border);
+  padding: 10px;
+  text-align: left;
+  font-size: 0.9rem;
+}
+.ventas-table th { font-weight: 600; background: #fafafa; }
+.ventas-table a { color: #000000; text-decoration: none; }
+
+.producto-img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 6px;
+  vertical-align: middle;
+}
+
+/* Acciones */
+.acciones {
+  gap: 8px;
+  justify-content: left;
+  align-items: center;
+  
+
+}
+.accion-btn {
+  background: #fff;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 23px;
+  padding: 10px;
+  border: 1px solid var(--border);
+  transition: background 0.2s;
+
+}
+.accion-btn:hover { background: #646464; color: #fff; }
+
+/* Toggle detalle */
+.imagen-accion-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+.toggle-detalle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 22px;
+  line-height: 1;
+  padding: 4px;
+}
+
+/* Estados */
+.estado {
+  padding: 4px 8px;
+  border-radius: 10px;
+  font-size: 0.8rem;
+  display: inline-block;
+}
+.estado.pago { background: #4caf50; color: #fff; }
+.estado.envio { background: #ff9800; color: #fff; }
+
+/* Detalle fila */
+.detalle-row { display: none; }
+.detalle-row.visible { display: table-row; }
+.detalle-contenido {
+  padding: 10px;
+  font-size: 0.9rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+.detalle-grid {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 6px 12px;
+}
+
+/* Footer info */
+.footer-info { padding: 12px; font-size: 0.85rem; color: #555; }
+
+/* Responsive */
+@media (max-width: 768px) {
+  .header-actions { display: none; }
+  .ventas-table thead { display: none; }
+  .ventas-table tr {
+    display: block;
+    margin: 12px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 10px;
+  }
+  .ventas-table td { display: block; border: none; padding: 6px 0; }
+  .ventas-table td:first-child { display: none; }
+}
+
+/* --------------------- REGISTRO DE VENTA ------------------------------*/
+
+main {
+  padding: 16px;
+  background: #fff;
+  border-bottom: 1px solid #ccc;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  
+}
+
+.form-group {
+  margin-bottom: 12px;
+}
+.form-group label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+.error-msg {
+  color: red;
+  font-size: 0.8rem;
+  margin-top: 2px;
+}
+button.primary {
+  background: #ffd700;
+  color: #000;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+button.primary:hover {
+  background: #e6c200;
+}
